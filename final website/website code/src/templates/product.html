@@ -1,0 +1,46 @@
+<main id="main">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../products.html">Products</a></li>
+<li><a href="../products.html#{{category_slug}}">{{category_name}}</a></li>
+<li><span aria-current="page">{{name}}</span></li>
+</ol></nav>
+
+<div class="pd-hero">
+<div class="pd-photo"><div class="pd-frame"><div class="pd-zoom"><img src="../img/products/{{slug}}-800.webp" srcset="{{srcset}}" sizes="(min-width: 1224px) 560px, (min-width: 900px) 46vw, (min-width: 600px) calc(100vw - 80px), 266px" width="1280" height="720" alt="{{name}}" fetchpriority="high" decoding="async"></div></div></div>
+<div class="pd-info">
+<span class="chip"><span class="ic" aria-hidden="true" style="background:transparent;color:#1D1D1F">{{category_icon}}</span>{{category_name}}</span>
+<h1>{{name}}</h1>
+<p class="sub">{{sub}}</p>
+<div class="actions"><a class="pill pill-red" href="../contact.html?product={{slug}}">Enquire about this product</a><a class="lnk" href="https://wa.me/{{wa_main}}?text={{wa_text}}">Ask on WhatsApp ›</a></div>
+</div>
+</div>
+
+<section aria-labelledby="facts-title">
+<h2 id="facts-title" class="sr-only">Key facts</h2>
+<dl class="facts" style="--n:{{fact_count}}">
+{{key_facts}}
+</dl>
+</section>
+</div>
+
+<nav class="jump" aria-label="On this page"><ul>{{jump}}</ul></nav>
+
+<div class="wrap">
+{{sections}}
+
+<div class="disclaimer" role="note"><span class="ico-c" aria-hidden="true">{{info_icon}}</span><p><strong>Please note</strong>{{disclaimer}}</p></div>
+
+{{waves}}
+<section class="cta-band" aria-labelledby="cta-title">
+<h2 id="cta-title">Interested in {{name}}?</h2>
+<p>Tell us the quantity you need and the destination country. We will confirm the specification with you against an approved sample.</p>
+<div class="actions"><a class="pill pill-gold pulse" href="../contact.html?product={{slug}}">Enquire about this product</a><a class="lnk lnk-gold" href="https://wa.me/{{wa_main}}?text={{wa_text}}">Ask on WhatsApp ›</a></div>
+</section>
+
+{{related}}
+</div>
+
+<div class="mbar"><a class="pill pill-red" href="../contact.html?product={{slug}}">Enquire</a><a class="pill pill-gold" href="https://wa.me/{{wa_main}}?text={{wa_text}}">WhatsApp</a></div>
+</main>

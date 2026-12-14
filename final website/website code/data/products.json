@@ -1,0 +1,1077 @@
+{
+  "categories": [
+    {
+      "slug": "agricultural-seeds-spices",
+      "name": "Agricultural Seeds & Spices",
+      "docx_heading": "1. Agricultural Seeds & Spices",
+      "tile_headline": "Flavour that travels.",
+      "tile_photo": "cumin-seeds"
+    },
+    {
+      "slug": "natural-vegetable-oils",
+      "name": "Natural & Vegetable Oils",
+      "docx_heading": "3. Natural & Vegetable Oils",
+      "tile_headline": "Oils with origin.",
+      "tile_photo": "castor-oil"
+    },
+    {
+      "slug": "natural-dietary-fibre",
+      "name": "Natural Dietary Fibre",
+      "docx_heading": "2. Natural Dietary Fibre",
+      "tile_headline": "Fibre, simply.",
+      "tile_photo": "psyllium-husk"
+    }
+  ],
+  "products": [
+    {
+      "slug": "coriander-seeds",
+      "name": "Coriander Seeds",
+      "category": "agricultural-seeds-spices",
+      "photo_source": "Agricultural Seeds & Spices/coriander seed.webp",
+      "docx_section": "Coriander Seeds",
+      "card_fact": "Botanical name",
+      "docx": {
+        "docx_category": "1. Agricultural Seeds & Spices",
+        "fields": [
+          {
+            "label": "Origin",
+            "source_label": "Origin",
+            "value": "India"
+          },
+          {
+            "label": "Botanical name",
+            "source_label": "Botanical name",
+            "value": "Coriandrum sativum"
+          },
+          {
+            "label": "Form",
+            "source_label": "Form",
+            "value": "Whole dried seeds"
+          },
+          {
+            "label": "Colour",
+            "source_label": "Colour",
+            "value": "Light brown to yellowish-brown"
+          },
+          {
+            "label": "Variety reference",
+            "source_label": "Variety reference",
+            "value": "IPM Coriander Seeds / EU-compliant"
+          },
+          {
+            "label": "Appearance",
+            "source_label": "Appearance",
+            "value": "Round, uniform, dry seeds"
+          },
+          {
+            "label": "Size",
+            "source_label": "Size",
+            "value": "3-5 mm"
+          },
+          {
+            "label": "Purity",
+            "source_label": "Purity",
+            "value": "98-99.5%"
+          },
+          {
+            "label": "Foreign matter",
+            "source_label": "Foreign matter",
+            "value": "0.5% maximum"
+          },
+          {
+            "label": "Admixture",
+            "source_label": "Admixture",
+            "value": "0.5% maximum"
+          },
+          {
+            "label": "Moisture",
+            "source_label": "Moisture",
+            "value": "6-8% maximum"
+          },
+          {
+            "label": "Broken seeds",
+            "source_label": "Broken seeds",
+            "value": "1% maximum"
+          },
+          {
+            "label": "Odour",
+            "source_label": "Odour",
+            "value": "Mild, sweet and citrusy"
+          },
+          {
+            "label": "Total ash",
+            "source_label": "Total ash",
+            "value": "9% maximum"
+          },
+          {
+            "label": "Acid-insoluble ash",
+            "source_label": "Acid-insoluble ash",
+            "value": "1.25% maximum"
+          },
+          {
+            "label": "Volatile oil",
+            "source_label": "Volatile oil",
+            "value": "0.2-0.4%"
+          },
+          {
+            "label": "Fibre",
+            "source_label": "Fibre",
+            "value": "11-13%"
+          },
+          {
+            "label": "Pesticide residue",
+            "source_label": "Pesticide residue",
+            "value": "As per applicable international standards"
+          },
+          {
+            "label": "Microbial load",
+            "source_label": "Microbial load",
+            "value": "As per food-safety standards"
+          },
+          {
+            "label": "Grades",
+            "source_label": "Grades",
+            "value": "",
+            "items": [
+              "Eagle Quality: 99.5%, premium and uniform",
+              "Single Parrot Quality: 99%, moderate quality with minor impurities",
+              "Double Parrot Quality: 98%, industrial/oil-extraction grade"
+            ]
+          },
+          {
+            "label": "Packaging",
+            "source_label": "Packaging",
+            "value": "PP bags, jute bags, paper bags; 10 kg, 25 kg, 50 kg, or customised"
+          },
+          {
+            "label": "Loading",
+            "source_label": "Loading",
+            "value": "20 ft - 9 MT; 40 ft - 18 MT"
+          },
+          {
+            "label": "Shelf life",
+            "source_label": "Shelf life",
+            "value": "Up to 1-2 years in cool, dry storage"
+          }
+        ],
+        "sections": [],
+        "internal_notes": [
+          "The reference filename uses \"Corriadner,\" but the customer-facing product name must be Coriander Seeds."
+        ],
+        "covered_by_disclaimer": []
+      }
+    },
+    {
+      "slug": "cumin-seeds",
+      "name": "Cumin Seeds",
+      "category": "agricultural-seeds-spices",
+      "photo_source": "Agricultural Seeds & Spices/cumin seed.webp",
+      "docx_section": "Cumin Seeds",
+      "card_fact": "Botanical name",
+      "docx": {
+        "docx_category": "1. Agricultural Seeds & Spices",
+        "fields": [
+          {
+            "label": "Origin",
+            "source_label": "Origin",
+            "value": "India"
+          },
+          {
+            "label": "Botanical name",
+            "source_label": "Botanical name",
+            "value": "Cuminum cyminum"
+          },
+          {
+            "label": "Form",
+            "source_label": "Form",
+            "value": "Whole dried seeds"
+          },
+          {
+            "label": "Colour",
+            "source_label": "Colour",
+            "value": "Brownish-yellow to dark brown"
+          },
+          {
+            "label": "Variety reference",
+            "source_label": "Variety reference",
+            "value": "IPM Cumin Seeds / EU-compliant"
+          },
+          {
+            "label": "Appearance",
+            "source_label": "Appearance",
+            "value": "Whole, oval-shaped, ridged seeds with consistent size"
+          },
+          {
+            "label": "Size",
+            "source_label": "Size",
+            "value": "4-6 mm length"
+          },
+          {
+            "label": "Moisture",
+            "source_label": "Moisture",
+            "value": "8-10% maximum"
+          },
+          {
+            "label": "Purity",
+            "source_label": "Purity",
+            "value": "95-99.5%, depending on grade"
+          },
+          {
+            "label": "Foreign matter",
+            "source_label": "Foreign matter",
+            "value": "1% maximum"
+          },
+          {
+            "label": "Admixture",
+            "source_label": "Admixture",
+            "value": "1% maximum"
+          },
+          {
+            "label": "Broken seeds",
+            "source_label": "Broken seeds",
+            "value": "2% maximum"
+          },
+          {
+            "label": "Odour",
+            "source_label": "Odour",
+            "value": "Strong, distinctive, warm and aromatic"
+          },
+          {
+            "label": "Total ash",
+            "source_label": "Total ash",
+            "value": "7.5% maximum"
+          },
+          {
+            "label": "Acid-insoluble ash",
+            "source_label": "Acid-insoluble ash",
+            "value": "1.5% maximum"
+          },
+          {
+            "label": "Volatile oil",
+            "source_label": "Volatile oil",
+            "value": "2.5-4%"
+          },
+          {
+            "label": "Fat content",
+            "source_label": "Fat content",
+            "value": "10-15%"
+          },
+          {
+            "label": "Pesticide residue",
+            "source_label": "Pesticide residue",
+            "value": "As per applicable international standards"
+          },
+          {
+            "label": "Microbial load",
+            "source_label": "Microbial load",
+            "value": "As per food-safety standards"
+          },
+          {
+            "label": "Grades",
+            "source_label": "Grades",
+            "value": "",
+            "items": [
+              "Premium: 99.5% purity, uniform size, strong aroma",
+              "Regular: 98% purity, good flavour",
+              "Industrial: Processing grade"
+            ]
+          },
+          {
+            "label": "Packaging",
+            "source_label": "Packaging",
+            "value": "PP bags, jute bags, cartons; 10 kg, 25 kg, 50 kg, or customised"
+          },
+          {
+            "label": "Loading",
+            "source_label": "Loading",
+            "value": "20 ft - 14 MT; 40 ft - 26 MT"
+          },
+          {
+            "label": "Shelf life",
+            "source_label": "Shelf life",
+            "value": "Up to 1-2 years in cool, dry storage"
+          }
+        ],
+        "sections": [],
+        "internal_notes": [],
+        "covered_by_disclaimer": []
+      }
+    },
+    {
+      "slug": "fennel-seeds",
+      "name": "Fennel Seeds",
+      "category": "agricultural-seeds-spices",
+      "photo_source": "Agricultural Seeds & Spices/fennel seed.webp",
+      "docx_section": "Fennel Seeds",
+      "card_fact": "Botanical name",
+      "docx": {
+        "docx_category": "1. Agricultural Seeds & Spices",
+        "fields": [
+          {
+            "label": "Origin",
+            "source_label": "Origin",
+            "value": "India"
+          },
+          {
+            "label": "Botanical name",
+            "source_label": "Botanical name",
+            "value": "Foeniculum vulgare"
+          },
+          {
+            "label": "Form",
+            "source_label": "Form",
+            "value": "Whole dried seeds"
+          },
+          {
+            "label": "Colour",
+            "source_label": "Colour",
+            "value": "Bright green to yellowish-green"
+          },
+          {
+            "label": "Variety reference",
+            "source_label": "Variety reference",
+            "value": "IPM Fennel Seeds / EU-compliant"
+          },
+          {
+            "label": "Appearance",
+            "source_label": "Appearance",
+            "value": "Uniform, oblong, grooved seeds"
+          },
+          {
+            "label": "Size",
+            "source_label": "Size",
+            "value": "3-5 mm"
+          },
+          {
+            "label": "Purity",
+            "source_label": "Purity",
+            "value": "99-99.5%"
+          },
+          {
+            "label": "Foreign matter",
+            "source_label": "Foreign matter",
+            "value": "0.5% maximum"
+          },
+          {
+            "label": "Admixture",
+            "source_label": "Admixture",
+            "value": "0.5% maximum"
+          },
+          {
+            "label": "Moisture",
+            "source_label": "Moisture",
+            "value": "6-8% maximum"
+          },
+          {
+            "label": "Broken seeds",
+            "source_label": "Broken seeds",
+            "value": "1% maximum"
+          },
+          {
+            "label": "Odour",
+            "source_label": "Odour",
+            "value": "Sweet, anise-like aroma"
+          },
+          {
+            "label": "Total ash",
+            "source_label": "Total ash",
+            "value": "9.5% maximum"
+          },
+          {
+            "label": "Acid-insoluble ash",
+            "source_label": "Acid-insoluble ash",
+            "value": "1.25% maximum"
+          },
+          {
+            "label": "Volatile oil",
+            "source_label": "Volatile oil",
+            "value": "1.5-2.5%"
+          },
+          {
+            "label": "Protein",
+            "source_label": "Protein",
+            "value": "10-12%"
+          },
+          {
+            "label": "Fibre",
+            "source_label": "Fibre",
+            "value": "11-13%"
+          },
+          {
+            "label": "Grades",
+            "source_label": "Grades",
+            "value": "",
+            "items": [
+              "Premium: 99.5%, bright green and uniform",
+              "Regular: 99%, moderate green with minor impurities",
+              "Commercial: 98%, yellowish-green"
+            ]
+          },
+          {
+            "label": "Packaging",
+            "source_label": "Packaging",
+            "value": "PP bags, jute bags, paper bags; 10 kg, 25 kg, 50 kg, or customised"
+          },
+          {
+            "label": "Loading",
+            "source_label": "Loading",
+            "value": "20 ft - 14 MT; 40 ft - 26 MT"
+          }
+        ],
+        "sections": [],
+        "internal_notes": [],
+        "covered_by_disclaimer": []
+      }
+    },
+    {
+      "slug": "fenugreek-seeds",
+      "name": "Fenugreek Seeds",
+      "category": "agricultural-seeds-spices",
+      "photo_source": "Agricultural Seeds & Spices/fenugreek seeds.webp",
+      "docx_section": "Fenugreek Seeds",
+      "card_fact": "Botanical name",
+      "docx": {
+        "docx_category": "1. Agricultural Seeds & Spices",
+        "fields": [
+          {
+            "label": "Origin",
+            "source_label": "Origin",
+            "value": "India; Rajasthan, Gujarat, Uttar Pradesh and Madhya Pradesh are listed"
+          },
+          {
+            "label": "Botanical name",
+            "source_label": "Botanical name",
+            "value": "Trigonella foenum-graecum"
+          },
+          {
+            "label": "Form",
+            "source_label": "Form",
+            "value": "Whole dried seeds"
+          },
+          {
+            "label": "Colour",
+            "source_label": "Colour",
+            "value": "Golden yellow"
+          },
+          {
+            "label": "Variety reference",
+            "source_label": "Variety reference",
+            "value": "IPM Fenugreek Seeds / EU-compliant"
+          },
+          {
+            "label": "Appearance",
+            "source_label": "Appearance",
+            "value": "Uniform, angular, golden-yellow seeds"
+          },
+          {
+            "label": "Size",
+            "source_label": "Size",
+            "value": "3-5 mm"
+          },
+          {
+            "label": "Purity",
+            "source_label": "Purity",
+            "value": "99-99.5%"
+          },
+          {
+            "label": "Foreign matter",
+            "source_label": "Foreign matter",
+            "value": "0.5% maximum"
+          },
+          {
+            "label": "Admixture",
+            "source_label": "Admixture",
+            "value": "0.5% maximum"
+          },
+          {
+            "label": "Moisture",
+            "source_label": "Moisture",
+            "value": "6-8% maximum"
+          },
+          {
+            "label": "Broken seeds",
+            "source_label": "Broken seeds",
+            "value": "1% maximum"
+          },
+          {
+            "label": "Odour",
+            "source_label": "Odour",
+            "value": "Characteristic, strong and slightly bitter"
+          },
+          {
+            "label": "Total ash",
+            "source_label": "Total ash",
+            "value": "4% maximum"
+          },
+          {
+            "label": "Acid-insoluble ash",
+            "source_label": "Acid-insoluble ash",
+            "value": "1% maximum"
+          },
+          {
+            "label": "Protein",
+            "source_label": "Protein",
+            "value": "23-26%"
+          },
+          {
+            "label": "Fibre",
+            "source_label": "Fibre",
+            "value": "6-8%"
+          },
+          {
+            "label": "Grades",
+            "source_label": "Grades",
+            "value": "",
+            "items": [
+              "Premium: 99.5%, clean and uniform",
+              "Regular: 99%, minimal impurities",
+              "Commercial: 98%, industrial-use grade"
+            ]
+          },
+          {
+            "label": "Packaging",
+            "source_label": "Packaging",
+            "value": "PP bags; 25 kg, 50 kg, or customised"
+          },
+          {
+            "label": "Loading",
+            "source_label": "Loading",
+            "value": "20 ft - 24 MT; 40 ft - 27 MT"
+          },
+          {
+            "label": "Shelf life",
+            "source_label": "Shelf life",
+            "value": "Up to 1-2 years in cool, dry storage"
+          }
+        ],
+        "sections": [],
+        "internal_notes": [],
+        "covered_by_disclaimer": []
+      }
+    },
+    {
+      "slug": "castor-oil",
+      "name": "Castor Oil",
+      "category": "natural-vegetable-oils",
+      "photo_source": "Natural & Vegetable Oils/castor oil.webp",
+      "docx_section": "Castor Oil",
+      "card_fact": "Grade reference",
+      "docx": {
+        "docx_category": "3. Natural & Vegetable Oils",
+        "fields": [
+          {
+            "label": "Origin",
+            "source_label": "Origin",
+            "value": "India"
+          },
+          {
+            "label": "Form",
+            "source_label": "Form",
+            "value": "Liquid"
+          },
+          {
+            "label": "Appearance",
+            "source_label": "Appearance",
+            "value": "Clear, pale-yellow liquid"
+          },
+          {
+            "label": "Colour",
+            "source_label": "Colour",
+            "value": "Pale yellow"
+          },
+          {
+            "label": "Scent",
+            "source_label": "Scent",
+            "value": "Mild, natural aroma"
+          },
+          {
+            "label": "Odour",
+            "source_label": "Odour",
+            "value": "Characteristic"
+          },
+          {
+            "label": "Moisture",
+            "source_label": "Moisture",
+            "value": "0.25% maximum"
+          },
+          {
+            "label": "Acid value",
+            "source_label": "Acid value",
+            "value": "2.0 mg KOH/g maximum"
+          },
+          {
+            "label": "Hydroxyl value",
+            "source_label": "Hydroxyl value",
+            "value": "160-168"
+          },
+          {
+            "label": "Grade reference",
+            "source_label": "Grade reference",
+            "value": "First Special Grade (FSG), 99% minimum purity"
+          },
+          {
+            "label": "Packaging",
+            "source_label": "Packaging reference",
+            "value": "",
+            "items": [
+              "Plastic bottle",
+              "HDPE drums",
+              "MS drums",
+              "IBC tanks",
+              "Flexi tanks"
+            ]
+          }
+        ],
+        "sections": [],
+        "internal_notes": [
+          "Do not list castor oil under edible oils unless REVAM EXIM has specifically approved food-grade documentation for that supply."
+        ],
+        "covered_by_disclaimer": []
+      }
+    },
+    {
+      "slug": "mahua-oil",
+      "name": "Mahua Oil",
+      "category": "natural-vegetable-oils",
+      "photo_source": "Natural & Vegetable Oils/mahua oil.webp",
+      "docx_section": "Mahua Oil",
+      "card_fact": "Botanical source",
+      "docx": {
+        "docx_category": "3. Natural & Vegetable Oils",
+        "fields": [
+          {
+            "label": "Botanical source",
+            "source_label": "Botanical source listed",
+            "value": "Madhuca longifolia seeds"
+          },
+          {
+            "label": "Form",
+            "source_label": "Form",
+            "value": "Liquid"
+          },
+          {
+            "label": "Molecular weight",
+            "source_label": "Molecular weight shown in the reference",
+            "value": "872.0 g/mol"
+          },
+          {
+            "label": "Boiling point",
+            "source_label": "Boiling point shown",
+            "value": "320°C"
+          },
+          {
+            "label": "Melting point",
+            "source_label": "Melting point shown",
+            "value": "-6°C"
+          },
+          {
+            "label": "Flash point",
+            "source_label": "Flash point shown",
+            "value": "210°C"
+          },
+          {
+            "label": "Solubility",
+            "source_label": "Solubility",
+            "value": "Insoluble in water; soluble in non-polar solvents"
+          },
+          {
+            "label": "Suggested buyer sectors",
+            "source_label": "Suggested buyer sectors",
+            "value": "cosmetic, skincare, haircare, personal-care, soap and botanical-formulation buyers"
+          }
+        ],
+        "sections": [],
+        "internal_notes": [],
+        "covered_by_disclaimer": []
+      }
+    },
+    {
+      "slug": "mustard-oil",
+      "name": "Mustard Oil",
+      "category": "natural-vegetable-oils",
+      "photo_source": "Natural & Vegetable Oils/mustard oil.webp",
+      "docx_section": "Mustard Oil",
+      "card_fact": "Product type",
+      "docx": {
+        "docx_category": "3. Natural & Vegetable Oils",
+        "fields": [
+          {
+            "label": "Category",
+            "source_label": "Category",
+            "value": "Natural & Vegetable Oils"
+          },
+          {
+            "label": "Product type",
+            "source_label": "Product type",
+            "value": "Kachi Ghani / Cold-Pressed Mustard Oil"
+          },
+          {
+            "label": "Origin",
+            "source_label": "Origin",
+            "value": "India"
+          },
+          {
+            "label": "Botanical source",
+            "source_label": "Botanical source",
+            "value": "Mustard seeds from Brassica juncea, Brassica campestris, Brassica napus, or an agreed blend"
+          },
+          {
+            "label": "Form",
+            "source_label": "Form",
+            "value": "Liquid"
+          },
+          {
+            "label": "Appearance",
+            "source_label": "Appearance",
+            "value": "Clear and free from turbidity, suspended matter, separated water, rancidity, added colour or flavour, mineral oil, and visible foreign matter"
+          },
+          {
+            "label": "Aroma",
+            "source_label": "Aroma",
+            "value": "Characteristic pungent mustard aroma"
+          },
+          {
+            "label": "Reference grade",
+            "source_label": "Reference grade",
+            "value": "Typical Grade-I Raw & Filtered Mustard Oil specification"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Typical Quality Parameters",
+            "table": {
+              "header": [
+                "Parameter",
+                "Typical Grade-I Reference"
+              ],
+              "rows": [
+                [
+                  "Moisture and insoluble impurities",
+                  "Maximum 0.25%"
+                ],
+                [
+                  "Natural allyl isothiocyanate",
+                  "Minimum 0.20%"
+                ],
+                [
+                  "Refractive index at 40°C",
+                  "1.4646-1.4662"
+                ],
+                [
+                  "Unsaponifiable matter",
+                  "Maximum 1.2%"
+                ],
+                [
+                  "Acid value",
+                  "Maximum 2.0"
+                ],
+                [
+                  "Iodine value, Wijs method",
+                  "96-112"
+                ],
+                [
+                  "Saponification value",
+                  "168-177"
+                ],
+                [
+                  "Specific gravity at 30°C/30°C",
+                  "0.907-0.910"
+                ],
+                [
+                  "Colour, Lovibond 1/4\" cell, Y + 5R",
+                  "Maximum 50"
+                ],
+                [
+                  "Bellier's turbidity temperature",
+                  "23.0-27.5°C"
+                ],
+                [
+                  "Peroxide value",
+                  "Maximum 15 meq O₂/kg"
+                ],
+                [
+                  "Argemone oil",
+                  "As per international standards"
+                ],
+                [
+                  "Hydrocyanic acid",
+                  "As per international standards"
+                ],
+                [
+                  "Mineral oil",
+                  "As per international standards"
+                ],
+                [
+                  "Oryzanol",
+                  "As per international standards"
+                ],
+                [
+                  "Polybromide test",
+                  "As per international standards"
+                ],
+                [
+                  "Admixture with other oils",
+                  "As per international standards"
+                ],
+                [
+                  "Hexane residue",
+                  "Not detected for cold-pressed/expeller-pressed oil"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "Applications",
+            "items": [
+              "Culinary use and traditional cooking",
+              "Food manufacturing",
+              "Pickles, sauces, seasoning and condiment applications",
+              "Bulk supply for distributors, wholesalers and food-service businesses"
+            ]
+          },
+          {
+            "title": "Packaging",
+            "text": "Available in food-contact-compliant retail or bulk packaging, subject to buyer requirement and final commercial agreement."
+          },
+          {
+            "title": "Documentation Available on Request",
+            "items": [
+              "Certificate of Analysis",
+              "Product specification sheet",
+              "Packing list",
+              "Country-of-origin documentation",
+              "Lot-specific food-safety and residue reports, where required"
+            ]
+          }
+        ],
+        "internal_notes": [],
+        "covered_by_disclaimer": [
+          "Specifications are indicative and must be confirmed against the approved sample, purchase order and lot-specific Certificate of Analysis."
+        ]
+      }
+    },
+    {
+      "slug": "peanut-oil",
+      "name": "Peanut Oil",
+      "category": "natural-vegetable-oils",
+      "photo_source": "Natural & Vegetable Oils/peanut oil.webp",
+      "docx_section": "Peanut Oil",
+      "card_fact": "Product synonym",
+      "site_notes": [
+        "Cold-pressed, hot-pressed and organic supplies are quoted on separate specifications on request."
+      ],
+      "docx": {
+        "docx_category": "3. Natural & Vegetable Oils",
+        "fields": [
+          {
+            "label": "Product synonym",
+            "source_label": "Product synonym",
+            "value": "Groundnut oil"
+          },
+          {
+            "label": "Source",
+            "source_label": "Source",
+            "value": "Peanut seeds"
+          },
+          {
+            "label": "Appearance",
+            "source_label": "Appearance",
+            "value": "Light yellow and clear"
+          },
+          {
+            "label": "Colour",
+            "source_label": "Colour",
+            "value": "Pale yellow to golden"
+          },
+          {
+            "label": "Moisture and impurities",
+            "source_label": "Moisture and impurities",
+            "value": "0.1% maximum"
+          },
+          {
+            "label": "Free fatty acids",
+            "source_label": "Free fatty acids",
+            "value": "1% maximum, as oleic acid"
+          },
+          {
+            "label": "Iodine value",
+            "source_label": "Iodine value",
+            "value": "87-96"
+          },
+          {
+            "label": "Saponification value",
+            "source_label": "Saponification value",
+            "value": "189-195 mg KOH/g"
+          },
+          {
+            "label": "Smoke point",
+            "source_label": "Smoke point",
+            "value": "232°C / 450°F"
+          },
+          {
+            "label": "Fat content",
+            "source_label": "Fat content",
+            "value": "49-50%"
+          },
+          {
+            "label": "Unsaponifiable matter",
+            "source_label": "Unsaponifiable matter",
+            "value": "0.9% maximum"
+          },
+          {
+            "label": "Aflatoxin",
+            "source_label": "Aflatoxin",
+            "value": "Below permissible limits, stated as 15 ppb or below"
+          },
+          {
+            "label": "Variants",
+            "source_label": "Variants shown",
+            "value": "cold-pressed, hot-pressed, organic"
+          }
+        ],
+        "sections": [],
+        "internal_notes": [
+          "Do not combine all three variants on one specification sheet. A cold-pressed product, refined product and certified organic product need separate specifications, packaging details, lab reports and labels."
+        ],
+        "covered_by_disclaimer": []
+      }
+    },
+    {
+      "slug": "psyllium-husk",
+      "name": "Psyllium Husk (Isabgol)",
+      "category": "natural-dietary-fibre",
+      "photo_source": "Natural Dietary Fibre/psyllium husk.webp",
+      "docx_section": "Psyllium Husk (Isabgol)",
+      "card_fact": "Grades",
+      "docx": {
+        "docx_category": "2. Natural Dietary Fibre",
+        "fields": [
+          {
+            "label": "Origin",
+            "source_label": "Origin",
+            "value": "India"
+          },
+          {
+            "label": "Botanical names",
+            "source_label": "Botanical names listed",
+            "value": "Plantago ispaghula and Plantago ovata"
+          },
+          {
+            "label": "Product",
+            "source_label": "Product",
+            "value": "Psyllium Husk"
+          },
+          {
+            "label": "Shelf life",
+            "source_label": "Shelf life",
+            "value": "2 years"
+          },
+          {
+            "label": "Grades",
+            "source_label": "Grades",
+            "value": "85%, 95%, 98%, and 99%"
+          },
+          {
+            "label": "Moisture",
+            "source_label": "Moisture",
+            "value": "10% maximum"
+          },
+          {
+            "label": "Swell volume (minimum)",
+            "source_label": "Swell volume minimum",
+            "value": "",
+            "items": [
+              "85%: 35 ml/g",
+              "95%: 50 ml/g",
+              "98%: 60 ml/g",
+              "99%: 70 ml/g"
+            ]
+          },
+          {
+            "label": "Total ash",
+            "source_label": "Total ash",
+            "value": "4% maximum"
+          },
+          {
+            "label": "Acid-insoluble ash",
+            "source_label": "Acid-insoluble ash",
+            "value": "1% maximum"
+          },
+          {
+            "label": "Heavy extraneous matter",
+            "source_label": "Heavy extraneous matter",
+            "value": "0.5% maximum"
+          },
+          {
+            "label": "Light extraneous matter",
+            "source_label": "Light extraneous matter",
+            "value": "",
+            "items": [
+              "85%: 15% maximum",
+              "95%: 5% maximum",
+              "98%: 2% maximum",
+              "99%: 1% maximum"
+            ]
+          },
+          {
+            "label": "Total plate count",
+            "source_label": "Total plate count",
+            "value": "Below 100,000 CFU/g"
+          },
+          {
+            "label": "Yeast and mould",
+            "source_label": "Yeast and mould",
+            "value": "Below 1,000 CFU/g"
+          },
+          {
+            "label": "E. coli",
+            "source_label": "E. coli",
+            "value": "Absent in 1 g"
+          },
+          {
+            "label": "Salmonella",
+            "source_label": "Salmonella",
+            "value": "Absent in 25 g"
+          },
+          {
+            "label": "Packaging",
+            "source_label": "Packaging",
+            "value": "",
+            "items": [
+              "HDPE laminated paper bags with food-grade liner: 15 kg, 25 kg, 50 lb",
+              "PP bags: 15 kg, 25 kg, 50 lb",
+              "Jute bags: 25 kg, 50 lb",
+              "Fibre drums: 25-50 kg"
+            ]
+          },
+          {
+            "label": "Loading",
+            "source_label": "Loading",
+            "value": "",
+            "items": [
+              "20 ft: 9 MT without pallets; 5 MT with pallets",
+              "40 ft: 20 MT without pallets; 10 MT with pallets"
+            ]
+          }
+        ],
+        "sections": [],
+        "internal_notes": [
+          "The reference has a few internal inconsistencies, including a general purity statement of 80-99% while its grade table starts at 85%. Use the four stated grades until your supplier confirms any other grade."
+        ],
+        "covered_by_disclaimer": []
+      }
+    }
+  ],
+  "label_tidy": {
+    "Botanical names listed": "Botanical names",
+    "Botanical source listed": "Botanical source",
+    "Molecular weight shown in the reference": "Molecular weight",
+    "Boiling point shown": "Boiling point",
+    "Melting point shown": "Melting point",
+    "Flash point shown": "Flash point",
+    "Packaging reference": "Packaging",
+    "Swell volume minimum": "Swell volume (minimum)",
+    "Variants shown": "Variants"
+  },
+  "disclaimer": "All product specifications shown on this website are indicative and are not 100% fixed. They may change with time, market availability, and international trade rules, regulations and government policies. Final specifications are confirmed against the approved sample, purchase order and lot-specific Certificate of Analysis."
+}

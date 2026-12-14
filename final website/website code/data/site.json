@@ -1,0 +1,182 @@
+{
+  "site_url": "",
+  "name": "REVAM EXIM",
+  "tagline": "Borderless Bond",
+  "description": "An India-based international trading and export venture specialising in agricultural commodities, spices, seeds and natural oils.",
+  "founders": [
+    "Devang Patel",
+    "Ashish Sharma"
+  ],
+  "email": "revamexim2026@gmail.com",
+  "phones": [
+    {
+      "display": "+91 8460602111",
+      "tel": "+918460602111",
+      "wa": "918460602111"
+    },
+    {
+      "display": "+91 8460603111",
+      "tel": "+918460603111",
+      "wa": "918460603111"
+    }
+  ],
+  "addresses": {
+    "registered": {
+      "label": "Registered address",
+      "lines": [
+        "B-306, Radharaman Complex,",
+        "Opp Ranjan School NH-8, T B Nagar,",
+        "Ahmedabad City, Ahmedabad,",
+        "Gujarat - 382350"
+      ],
+      "street": "B-306, Radharaman Complex, Opp Ranjan School NH-8, T B Nagar",
+      "locality": "Ahmedabad",
+      "region": "Gujarat",
+      "postal": "382350"
+    },
+    "corporate": {
+      "label": "Corporate address",
+      "lines": [
+        "A-610, World Trade Tower,",
+        "Skoda Showroom, Village Makarba, Taluka,",
+        "Ahmedabad City, Pin 380051,",
+        "Suit No. 7P"
+      ],
+      "street": "A-610, World Trade Tower, Skoda Showroom, Village Makarba, Taluka, Suit No. 7P",
+      "locality": "Ahmedabad",
+      "region": "Gujarat",
+      "postal": "380051"
+    }
+  },
+  "about": {
+    "eyebrow": "About us",
+    "headline_a": "Built on Vision.",
+    "headline_b": "Driven by Trust.",
+    "paragraphs": [
+      "REVAM EXIM was founded by Devang Patel and Ashish Sharma, two young entrepreneurs united by a shared vision of building a trusted name in international trade. REVAM EXIM is an India-based international trading and export venture specialising in agricultural commodities, spices, seeds and natural oils.",
+      "With a vision to connect India's agricultural resources with international markets, we aim to establish long-term business relationships with global importers, distributors, wholesalers, manufacturers and industrial buyers.",
+      "Our business focuses on the sourcing, trading and supply of a diverse range of agricultural products, including traditional Indian spices, oilseeds, natural dietary fibres and plant-based oils.",
+      "Operating from Gujarat, India, REVAM EXIM aims to leverage India's strong agricultural production and commodity-trading ecosystem to serve diverse international market requirements.",
+      "We believe in building business relationships through professional communication, responsible sourcing, product-focused trading and a commitment to customer satisfaction."
+    ]
+  },
+  "approach": {
+    "intro": "At REVAM EXIM, we focus on developing a dependable and professional international trading network. Our business approach is built around:",
+    "items": [
+      [
+        "Product Quality",
+        "Understanding product specifications and customer requirements."
+      ],
+      [
+        "Responsible Sourcing",
+        "Developing relationships with reliable suppliers and producers."
+      ],
+      [
+        "Competitive Procurement",
+        "Working towards commercially competitive sourcing arrangements."
+      ],
+      [
+        "Customer Satisfaction",
+        "Understanding the requirements of international buyers."
+      ],
+      [
+        "Professional Relationships",
+        "Building transparent and long-term business partnerships."
+      ],
+      [
+        "Market Development",
+        "Exploring opportunities across international agricultural commodity markets."
+      ]
+    ]
+  },
+  "vision": "To establish REVAM EXIM as a recognised and trusted name in international agricultural commodity trading, connecting quality Indian products with businesses across the world.",
+  "mission": "To facilitate international trade through reliable sourcing, diversified agricultural products, professional business practices and sustainable commercial relationships.",
+  "why": [
+    "India-based agricultural commodity trading venture.",
+    "Diversified range of agricultural seeds, spices, dietary fibres and natural oils.",
+    "Focus on Indian-origin agricultural products.",
+    "Commitment to professional sourcing and trading practices.",
+    "Customer-oriented approach to product requirements.",
+    "Long-term vision for international business development."
+  ],
+  "philosophy": [
+    "We believe that international trade is not merely about moving products across geographical boundaries. It is about creating opportunities, connecting businesses and developing relationships that stand the test of time.",
+    "At REVAM EXIM, we aim to build meaningful connections between suppliers, businesses and international markets."
+  ],
+  "buying_steps": [
+    [
+      "Send an enquiry",
+      "Tell us the product, the quantity you need and the destination country, by email, WhatsApp or the form."
+    ],
+    [
+      "Confirm sample and specification",
+      "Specifications on this website are indicative. We agree the specification with you against an approved sample."
+    ],
+    [
+      "Purchase order",
+      "Final specifications are confirmed against the approved sample and your purchase order."
+    ],
+    [
+      "Certificate of Analysis and documents",
+      "A lot-specific Certificate of Analysis and other documents are available on request."
+    ]
+  ],
+  "glance": [
+    [
+      "globe",
+      "India-based",
+      "An international trading and export venture."
+    ],
+    [
+      "pin",
+      "Gujarat",
+      "Where we operate from."
+    ],
+    [
+      "people",
+      "Founded by two entrepreneurs",
+      "United by a shared vision."
+    ],
+    [
+      "buyers",
+      "Global buyers",
+      "Importers, distributors, wholesalers, manufacturers and industrial buyers."
+    ]
+  ],
+  "category_copy": {
+    "agricultural-seeds-spices": {
+      "icon": "leaf",
+      "style": "sq-grey",
+      "pill": "pill-red",
+      "lnk": "",
+      "lines": [
+        "Whole dried seeds of Indian origin, each with its own indicative specification and grades.",
+        "Packed in the bag sizes you need, or customised."
+      ]
+    },
+    "natural-vegetable-oils": {
+      "icon": "drop",
+      "style": "sq-dark",
+      "pill": "pill-gold",
+      "lnk": " lnk-gold",
+      "lines": [
+        "Natural and vegetable oils, each with its own technical specification.",
+        "Supplied for culinary, personal-care and industrial buyers."
+      ]
+    },
+    "natural-dietary-fibre": {
+      "icon": "grain",
+      "style": "sq-cream",
+      "pill": "pill-red",
+      "lnk": "",
+      "lines": [
+        "Natural dietary fibre in four grades: 85%, 95%, 98% and 99%.",
+        "Supplied in bags and drums, loaded by the container."
+      ]
+    }
+  },
+  "founder_lines": {
+    "Devang Patel": "Committed to professionalism, quality, and long-term partnership in international trade.",
+    "Ashish Sharma": "Has focused on building strong business relationships and contributing to sustainable growth in global trade."
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REVAM EXIM">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:image" content="{{og_image}}">
+<meta property="og:image:width" content="768">
+<meta property="og:image:height" content="398">
+<meta property="og:image:alt" content="REVAM EXIM, Borderless Bond">
+{{url_meta}}<link rel="icon" href="{{root}}favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="{{root}}apple-touch-icon.png">
+<link rel="stylesheet" href="{{root}}css/site.css">
+<script>document.documentElement.classList.add("js")</script>
+{{jsonld}}</head>
+<body{{body_attr}}>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="bar">
+<a class="brand" href="{{root}}index.html"><img src="{{root}}img/logo-nav-244.webp" srcset="{{root}}img/logo-nav-122.webp 1x, {{root}}img/logo-nav-244.webp 2x, {{root}}img/logo-nav-366.webp 3x" width="122" height="54" alt="REVAM EXIM"></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"><span></span></span><span class="label">Menu</span></button>
+<nav id="site-nav" class="nav" aria-label="Main">
+<a class="nl" href="{{root}}products.html"{{cur_products}}>Products</a>
+<a class="nl" href="{{root}}about.html"{{cur_about}}>About</a>
+<a class="nl" href="{{root}}contact.html"{{cur_contact}}>Contact</a>
+<a class="pill pill-red" href="{{root}}contact.html">Enquire</a>
+</nav>
+</div>
+<div class="prog" aria-hidden="true"></div>
+</header>
+
+{{content}}
+
+<footer class="site-footer">
+<div class="foot">
+<div>
+<p class="fbrand">REVAM EXIM · Borderless Bond</p>
+<p>{{company_description}}</p>
+<p>Operating from Gujarat, India.</p>
+</div>
+<div>
+<h2>Registered address</h2>
+<address>{{registered_address}}</address>
+</div>
+<div>
+<h2>Corporate address</h2>
+<address>{{corporate_address}}</address>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="mailto:{{email}}">{{email}}</a></li>
+{{footer_phones}}
+</ul>
+</div>
+</div>
+<div class="foot-bottom"><div>
+<p>{{disclaimer_short}}</p>
+<p>© {{year}} REVAM EXIM. All rights reserved.</p>
+<p class="foot-links"><a href="{{root}}products.html">Products</a><a href="{{root}}about.html">About</a><a href="{{root}}contact.html">Contact</a></p>
+</div></div>
+</footer>
+<script src="{{root}}js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<section id="enquiry" class="sec" aria-labelledby="enquiry-title">
+<div class="enq">
+<h2 id="enquiry-title" class="rev">{{enquiry_heading}}</h2>
+<p>Tell us the product, the quantity you need and the destination country.</p>
+<form class="form" data-enquiry action="mailto:{{email}}" method="post" enctype="text/plain">
+<div class="field">
+<label for="f-name">Your name</label>
+<input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+<p class="err" id="f-name-err" aria-live="polite"></p>
+</div>
+<div class="field">
+<label for="f-company">Company <span class="opt">(optional)</span></label>
+<input id="f-company" name="company" type="text" autocomplete="organization">
+</div>
+<div class="field">
+<label for="f-email">Email</label>
+<input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+<p class="err" id="f-email-err" aria-live="polite"></p>
+</div>
+<div class="field">
+<label for="f-country">Destination country</label>
+<input id="f-country" name="country" type="text" autocomplete="country-name" required aria-describedby="f-country-err">
+<p class="err" id="f-country-err" aria-live="polite"></p>
+</div>
+<div class="field">
+<label for="f-product">{{product_label}}</label>
+<select id="f-product" name="product" required aria-describedby="f-product-err">
+<option value="">{{choose_text}}</option>
+{{product_options}}
+</select>
+<p class="err" id="f-product-err" aria-live="polite"></p>
+</div>
+<div class="field">
+<label for="f-qty">Quantity needed</label>
+<input id="f-qty" name="quantity" type="text" placeholder="For example: one 20 ft container" required aria-describedby="f-qty-err">
+<p class="err" id="f-qty-err" aria-live="polite"></p>
+</div>
+<div class="field full">
+<label for="f-msg">Message <span class="opt">(optional)</span></label>
+<textarea id="f-msg" name="message" rows="4"></textarea>
+</div>
+<div class="full form-actions">
+<button class="pill pill-red" type="submit" data-via="email">Send by email</button>
+<button class="pill pill-gold" type="submit" data-via="whatsapp">Send on WhatsApp</button>
+</div>
+<p class="full form-note">Each button opens your email app or WhatsApp with your enquiry already written. Nothing is sent until you press send there.</p>
+<p class="full form-status" role="status" aria-live="polite"></p>
+</form>
+<div class="contact-line">
+<a href="mailto:{{email}}">{{email}}</a>
+{{contact_line_phones}}
+<a class="pill pill-gold pulse" href="https://wa.me/{{wa_main}}">Chat on WhatsApp</a>
+</div>
+</div>
+</section>

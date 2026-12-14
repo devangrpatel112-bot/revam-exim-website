@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REVAM EXIM reference homepage (design reference only)</title>
+<!-- DESIGN REFERENCE ONLY. Not the final site. Photo areas are grey placeholders.
+     The final site must use the real product photos and the real company content. -->
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI","Helvetica Neue",Arial,sans-serif;color:#1D1D1F;background:#fff;-webkit-font-smoothing:antialiased}
+a{color:#C20000;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #F5A800;outline-offset:2px}
+@keyframes fxup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes fxtile{from{opacity:0;transform:translateY(48px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes fxpulse{0%{box-shadow:0 0 0 0 rgba(245,168,0,.6)}70%{box-shadow:0 0 0 14px rgba(245,168,0,0)}100%{box-shadow:0 0 0 0 rgba(245,168,0,0)}}
+.hero>*{animation:fxup .8s cubic-bezier(.2,.7,.2,1) both}
+.hero>*:nth-child(2){animation-delay:.1s}.hero>*:nth-child(3){animation-delay:.2s}.hero>*:nth-child(4){animation-delay:.3s}
+.pill{display:inline-block;border-radius:980px;padding:12px 24px;font-size:17px;font-weight:600;transition:transform .2s ease,filter .2s ease}
+.pill:hover{transform:scale(1.04);filter:brightness(1.08)}
+.lnk{font-size:19px;font-weight:600;transition:letter-spacing .2s ease}
+.lnk:hover{letter-spacing:.02em}
+.nav a.nl{color:#1D1D1F;font-size:14px;opacity:.8;transition:opacity .2s ease}
+.nav a.nl:hover{opacity:1}
+.tile{overflow:hidden}
+.tile [data-picture-slot]{transition:transform .6s ease}
+.tile:hover [data-picture-slot]{transform:scale(1.03)}
+.pulse{animation:fxpulse 2.4s ease-out infinite}
+@supports (animation-timeline:view()){.rev{animation:fxtile both linear;animation-timeline:view();animation-range:entry 0% entry 55%}}
+@keyframes fxfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes fxfloat2{0%,100%{transform:translateY(0) translateX(0)}50%{transform:translateY(10px) translateX(8px)}}
+@keyframes fxdash{to{stroke-dashoffset:-160}}
+@keyframes fxmarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes fxshine{to{background-position:200% 0}}
+@keyframes fxprog{to{transform:scaleX(1)}}
+.float{animation:fxfloat 6s ease-in-out infinite}
+@media (min-width:1100px){.marq{display:flex;width:max-content;animation:fxmarq 40s linear infinite}
+.marq:hover{animation-play-state:paused}
+.shine{background:linear-gradient(90deg,#F5A800 0%,#FFE9A8 25%,#F5A800 50%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:fxshine 4s linear infinite}
+.tile{transition:box-shadow .3s ease}
+.tile:hover{box-shadow:0 0 0 2px rgba(245,168,0,.6),0 18px 40px rgba(0,0,0,.12)}
+.prog{animation:none}
+@supports (animation-timeline:scroll()){.prog{animation:fxprog linear both;animation-timeline:scroll(root)}}
+@keyframes fxwave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes fxsail{from{left:-300px}to{left:100%}}
+@keyframes fxbob{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(4px) rotate(1.2deg)}}
+.sail{animation:fxsail 30s linear infinite}
+.bob{animation:fxbob 3.4s ease-in-out infinite;transform-origin:50% 90%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div style="display:flex;flex-direction:column;background:#fff">
+
+<header class="nav" style="position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)">
+<div style="max-width:1200px;margin:0 auto;padding:6px 24px;min-height:52px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between">
+<a href="#top" aria-label="REVAM EXIM home" style="display:flex"><div style="height:54px;overflow:hidden"><img src="basic%20information/logo%20.jpeg" alt="REVAM EXIM" style="height:64px;width:auto;display:block"></div></a>
+<nav style="display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center">
+<a class="nl" href="#products">Products</a>
+<a class="nl" href="#belief">Our belief</a>
+<a class="nl" href="#process">How we export</a>
+<a class="pill" href="#enquiry" style="background:#C20000;color:#fff;padding:7px 16px;font-size:14px">Enquire</a>
+</nav>
+</div>
+<div class="prog" aria-hidden="true" style="position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:#C20000;transform-origin:0 50%;transform:scaleX(0)"></div>
+</header>
+
+<section id="top" style="background:#fff;position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:radial-gradient(circle, #cfcfd4 1.2px, transparent 1.4px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%, #000 15%, transparent 68%);mask-image:radial-gradient(ellipse at 50% 30%, #000 15%, transparent 68%);opacity:.8"></div>
+
+<div class="hero" style="position:relative;z-index:1;max-width:980px;margin:0 auto;padding:88px 24px 56px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px">
+<div><img src="basic%20information/logo%20.jpeg" alt="REVAM EXIM, Borderless Bond" style="width:min(400px, 78vw);height:auto;display:block;margin-bottom:8px"></div>
+<h1 style="margin:0;font-size:clamp(48px,8vw,92px);line-height:1.04;font-weight:700;letter-spacing:-.035em;text-wrap:balance">Borderless Bond.</h1>
+<p style="margin:0;font-size:clamp(21px,2.4vw,28px);line-height:1.3;font-weight:500;color:#6e6e73;max-width:720px;text-wrap:balance">Seeds, natural oils and dietary fibre from India, delivered worldwide.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:center;margin-top:8px">
+<a class="pill" href="#enquiry" style="background:#C20000;color:#fff">Send enquiry</a>
+<a class="lnk" href="#products">See the range ›</a>
+</div>
+</div>
+<div aria-hidden="true" style="position:relative;z-index:1;overflow:hidden;height:150px;margin:0 0 28px"><div style="position:absolute;left:0;right:0;bottom:0;height:70px"><svg viewBox="0 0 2880 120" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;left:0;bottom:0;width:200%;height:100%;animation:fxwave 16s linear infinite"><path d="M0 50 q90 -34 180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 V120 H0Z" fill="#BCD6EE" fill-opacity=".7"/></svg></div><div class="sail" style="position:absolute;left:40%;bottom:26px;width:260px"><div class="bob"><svg viewBox="0 0 300 110" width="260" height="95" aria-hidden="true" style="display:block"><path d="M8 70h284l-30 32H40z" fill="#1D1D1F"/><path d="M14 78h272" stroke="#C20000" stroke-width="4"/><rect x="26" y="34" width="34" height="36" fill="#fff" stroke="#d2d2d7"/><rect x="31" y="40" width="24" height="6" fill="#6e6e73"/><rect x="31" y="50" width="24" height="4" fill="#d2d2d7"/><rect x="66" y="42" width="8" height="28" fill="#C20000"/><rect x="74" y="57" width="25" height="12" rx="1" fill="#C20000"/><rect x="74" y="44" width="25" height="12" rx="1" fill="#E8E8ED"/><rect x="74" y="31" width="25" height="12" rx="1" fill="#C20000"/><rect x="101" y="57" width="25" height="12" rx="1" fill="#F5A800"/><rect x="101" y="44" width="25" height="12" rx="1" fill="#3A3A3C"/><rect x="101" y="31" width="25" height="12" rx="1" fill="#F5A800"/><rect x="128" y="57" width="25" height="12" rx="1" fill="#E8E8ED"/><rect x="128" y="44" width="25" height="12" rx="1" fill="#C20000"/><rect x="155" y="57" width="25" height="12" rx="1" fill="#3A3A3C"/><rect x="155" y="44" width="25" height="12" rx="1" fill="#F5A800"/><rect x="155" y="31" width="25" height="12" rx="1" fill="#C20000"/><rect x="182" y="57" width="25" height="12" rx="1" fill="#C20000"/><rect x="182" y="44" width="25" height="12" rx="1" fill="#E8E8ED"/><rect x="182" y="31" width="25" height="12" rx="1" fill="#F5A800"/><rect x="209" y="57" width="25" height="12" rx="1" fill="#F5A800"/><rect x="209" y="44" width="25" height="12" rx="1" fill="#C20000"/><rect x="236" y="57" width="25" height="12" rx="1" fill="#E8E8ED"/><rect x="236" y="44" width="25" height="12" rx="1" fill="#F5A800"/><rect x="236" y="31" width="25" height="12" rx="1" fill="#3A3A3C"/></svg></div></div><div style="position:absolute;left:0;right:0;bottom:0;height:62px"><svg viewBox="0 0 2880 120" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;left:0;bottom:0;width:200%;height:100%;animation:fxwave 9s linear infinite reverse;height:70%"><path d="M0 50 q90 -34 180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 t180 0 V120 H0Z" fill="#8DB8E0" fill-opacity=".75"/></svg></div></div>
+<div style="position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 24px 72px">
+<div data-picture-slot style="width:100%;aspect-ratio:21 / 9;background:#F5F5F7;border-radius:18px;display:flex;align-items:center;justify-content:center;color:#6e6e73;font-size:17px;text-align:center;padding:16px;box-sizing:border-box">Hero photo: a container loading at an Indian port</div>
+</div>
+</section>
+
+<div aria-label="Our products: coriander, cumin, fennel, fenugreek, castor oil, mahua oil, mustard oil, peanut oil, psyllium husk" style="background:#1D1D1F;color:#F5F5F7;overflow:hidden;font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:16px 0;margin-bottom:12px"><div class="marq" aria-hidden="true"><div style="display:flex;align-items:center"><span style="padding:0 26px;white-space:nowrap">Coriander</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Cumin</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Fennel</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Fenugreek</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Castor oil</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Mahua oil</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Mustard oil</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Peanut oil</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Psyllium husk</span><span aria-hidden="true" style="color:#F5A800">◆</span></div><div style="display:flex;align-items:center"><span style="padding:0 26px;white-space:nowrap">Coriander</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Cumin</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Fennel</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Fenugreek</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Castor oil</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Mahua oil</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Mustard oil</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Peanut oil</span><span aria-hidden="true" style="color:#F5A800">◆</span><span style="padding:0 26px;white-space:nowrap">Psyllium husk</span><span aria-hidden="true" style="color:#F5A800">◆</span></div></div></div>
+
+<section id="products" style="background:#fff;padding:0 12px">
+<div style="max-width:1224px;margin:0 auto;display:flex;flex-direction:column;gap:12px">
+
+<article class="tile rev" style="background:#F5F5F7;border-radius:18px;display:flex;flex-direction:column;align-items:center;text-align:center">
+<div style="padding:64px 24px 36px;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:720px">
+<span style="font-size:17px;font-weight:600;color:#6e6e73">Agricultural seeds and spices</span>
+<h2 style="margin:0;font-size:clamp(36px,5vw,56px);line-height:1.07;font-weight:700;letter-spacing:-.03em">Flavour that travels.</h2>
+<p style="margin:0;font-size:clamp(19px,2vw,24px);line-height:1.35;color:#1D1D1F;text-wrap:balance">Coriander, cumin, fennel and fenugreek, packed to your specification.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:center;margin-top:12px">
+<a class="pill" href="#enquiry" style="background:#C20000;color:#fff">Enquire</a>
+<a class="lnk" href="#enquiry">Ask for a sample ›</a>
+</div>
+</div>
+<div style="width:100%;padding:0 24px 24px;box-sizing:border-box"><div data-picture-slot style="width:100%;aspect-ratio:21 / 8;background:#E8E8ED;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#6e6e73;font-size:16px">Photo: seeds and spices</div></div>
+</article>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(min(100%, 420px), 1fr));gap:12px">
+
+<article class="tile rev" style="background:#1D1D1F;color:#fff;border-radius:18px;display:flex;flex-direction:column;align-items:center;text-align:center">
+<div style="padding:56px 24px 32px;display:flex;flex-direction:column;align-items:center;gap:12px">
+<span style="font-size:17px;font-weight:600;color:#A1A1A6">Natural and vegetable oils</span>
+<h2 style="margin:0;font-size:clamp(34px,4vw,48px);line-height:1.08;font-weight:700;letter-spacing:-.03em">Oils with origin.</h2>
+<p style="margin:0;font-size:clamp(18px,1.8vw,21px);line-height:1.38;color:#D2D2D7;max-width:420px;text-wrap:balance">Castor, mahua, mustard and peanut oil, shipped in bulk or in packs.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:center;margin-top:12px">
+<a class="pill" href="#enquiry" style="background:#F5A800;color:#1D1D1F">Enquire</a>
+<a class="lnk" href="#enquiry" style="color:#F5A800">Get a quote ›</a>
+</div>
+</div>
+<div style="width:100%;padding:0 24px 24px;box-sizing:border-box;margin-top:auto"><div data-picture-slot style="width:100%;aspect-ratio:4 / 3;background:#2C2C2E;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#A1A1A6;font-size:16px">Photo: oils</div></div>
+</article>
+
+<article class="tile rev" style="background:#FFF6E0;border-radius:18px;display:flex;flex-direction:column;align-items:center;text-align:center">
+<div style="padding:56px 24px 32px;display:flex;flex-direction:column;align-items:center;gap:12px">
+<span style="font-size:17px;font-weight:600;color:#8a6200">Natural dietary fibre</span>
+<h2 style="margin:0;font-size:clamp(34px,4vw,48px);line-height:1.08;font-weight:700;letter-spacing:-.03em">Fibre, simply.</h2>
+<p style="margin:0;font-size:clamp(18px,1.8vw,21px);line-height:1.38;color:#1D1D1F;max-width:420px;text-wrap:balance">Psyllium husk for food and wellness buyers around the world.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:center;margin-top:12px">
+<a class="pill" href="#enquiry" style="background:#C20000;color:#fff">Enquire</a>
+<a class="lnk" href="#enquiry">Get a quote ›</a>
+</div>
+</div>
+<div style="width:100%;padding:0 24px 24px;box-sizing:border-box;margin-top:auto"><div data-picture-slot style="width:100%;aspect-ratio:4 / 3;background:#F7E6B8;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#6b4e00;font-size:16px">Photo: psyllium husk</div></div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="belief" style="background:#fff;padding:12px">
+<div class="rev" style="max-width:1224px;margin:0 auto;background:#1D1D1F;color:#fff;border-radius:18px;padding:88px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
+<span style="font-size:17px;font-weight:600;color:#A1A1A6">What we believe in</span>
+<h2 style="margin:0;font-size:clamp(44px,7vw,80px);line-height:1.04;font-weight:700;letter-spacing:-.035em">Borderless <span class="shine">Bond.</span></h2>
+<p style="margin:0;font-size:clamp(19px,2vw,24px);line-height:1.4;color:#D2D2D7;max-width:680px;text-wrap:balance">Distance and borders should never weaken the trust between a grower in India and a buyer overseas. Every shipment we send is built on that bond.</p>
+</div>
+</section>
+
+<section style="background:#fff">
+<div class="rev" style="max-width:980px;margin:0 auto;padding:120px 24px;text-align:center;font-size:clamp(34px,5.4vw,64px);line-height:1.1;font-weight:700;letter-spacing:-.03em;text-wrap:balance">
+<span>Sourced in India. Checked before it ships. </span><span style="color:#86868b">Packed to your spec. Documented for customs.</span>
+</div>
+</section>
+
+<section id="process" style="background:#F5F5F7">
+<div style="max-width:1200px;margin:0 auto;padding:96px 24px;display:flex;flex-direction:column;gap:48px">
+<h2 class="rev" style="margin:0;font-size:clamp(34px,5vw,56px);line-height:1.07;font-weight:700;letter-spacing:-.03em;text-align:center">How an order moves.</h2>
+<ol class="rev" style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));gap:12px">
+<li style="background:#fff;border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:10px"><span style="font-size:56px;font-weight:700;letter-spacing:-.03em;color:#C20000;line-height:1">1</span><h3 style="margin:0;font-size:24px;font-weight:700;letter-spacing:-.02em">Send your enquiry</h3><p style="margin:0;font-size:17px;line-height:1.45;color:#6e6e73">Tell us the product, quantity and destination port.</p></li>
+<li style="background:#fff;border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:10px"><span style="font-size:56px;font-weight:700;letter-spacing:-.03em;color:#C20000;line-height:1">2</span><h3 style="margin:0;font-size:24px;font-weight:700;letter-spacing:-.02em">Get samples and a quote</h3><p style="margin:0;font-size:17px;line-height:1.45;color:#6e6e73">We send specifications, a sample and a price for your terms.</p></li>
+<li style="background:#fff;border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:10px"><span style="font-size:56px;font-weight:700;letter-spacing:-.03em;color:#C20000;line-height:1">3</span><h3 style="margin:0;font-size:24px;font-weight:700;letter-spacing:-.02em">Packing and inspection</h3><p style="margin:0;font-size:17px;line-height:1.45;color:#6e6e73">The lot is packed, checked and loaded into the container.</p></li>
+<li style="background:#fff;border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:10px"><span style="font-size:56px;font-weight:700;letter-spacing:-.03em;color:#C20000;line-height:1">4</span><h3 style="margin:0;font-size:24px;font-weight:700;letter-spacing:-.02em">Shipping and documents</h3><p style="margin:0;font-size:17px;line-height:1.45;color:#6e6e73">We ship to your port and send the documents for clearance.</p></li>
+</ol>
+</div>
+</section>
+
+<section id="enquiry" style="background:#fff">
+<div style="max-width:820px;margin:0 auto;padding:104px 24px 96px;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center">
+<h2 class="rev" style="margin:0;font-size:clamp(36px,5.4vw,64px);line-height:1.06;font-weight:700;letter-spacing:-.035em">Request a quote.</h2>
+<p style="margin:0;font-size:clamp(19px,2vw,24px);line-height:1.4;color:#6e6e73;max-width:560px;text-wrap:balance">Tell us what you need. We reply with specifications, samples and pricing.</p>
+<form class="rev" style="width:100%;box-sizing:border-box;background:#F5F5F7;border-radius:18px;padding:32px;display:grid;grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));gap:16px;text-align:left;margin-top:16px">
+<label for="f-name" style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px">Your name<input id="f-name" type="text" style="height:48px;border:1px solid #d2d2d7;border-radius:12px;padding:0 14px;font:inherit;font-weight:400;background:#fff"></label>
+<label for="f-company" style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px">Company<input id="f-company" type="text" style="height:48px;border:1px solid #d2d2d7;border-radius:12px;padding:0 14px;font:inherit;font-weight:400;background:#fff"></label>
+<label for="f-email" style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px">Email<input id="f-email" type="email" style="height:48px;border:1px solid #d2d2d7;border-radius:12px;padding:0 14px;font:inherit;font-weight:400;background:#fff"></label>
+<label for="f-country" style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px">Destination country<input id="f-country" type="text" style="height:48px;border:1px solid #d2d2d7;border-radius:12px;padding:0 14px;font:inherit;font-weight:400;background:#fff"></label>
+<label for="f-product" style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px">Product<select id="f-product" style="height:48px;border:1px solid #d2d2d7;border-radius:12px;padding:0 12px;font:inherit;font-weight:400;background:#fff"><option>Seeds and spices</option><option>Natural and vegetable oils</option><option>Psyllium husk</option></select></label>
+<label for="f-qty" style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px">Quantity needed<input id="f-qty" type="text" style="height:48px;border:1px solid #d2d2d7;border-radius:12px;padding:0 14px;font:inherit;font-weight:400;background:#fff"></label>
+<label for="f-msg" style="grid-column:1 / -1;display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px">Message<textarea id="f-msg" rows="4" style="border:1px solid #d2d2d7;border-radius:12px;padding:12px 14px;font:inherit;font-weight:400;background:#fff;resize:vertical"></textarea></label>
+<button type="button" class="pill" style="grid-column:1 / -1;background:#C20000;color:#fff;border:0;cursor:pointer;font-family:inherit;padding:15px 24px">Send enquiry</button>
+</form>
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:center;align-items:center;margin-top:12px;font-size:17px">
+<span>revamexim2026@gmail.com</span><span>+91 8460602111</span>
+<a class="pill pulse" href="https://wa.me/918460602111" style="background:#F5A800;color:#1D1D1F;padding:10px 20px">Chat on WhatsApp</a>
+</div>
+</div>
+</section>
+
+<footer style="background:#F5F5F7;color:#6e6e73;font-size:13px;line-height:1.6">
+<div style="max-width:1200px;margin:0 auto;padding:40px 24px 20px;display:flex;flex-wrap:wrap;gap:28px 56px;justify-content:space-between">
+<div style="flex:1 1 200px"><span style="font-size:17px;font-weight:700;color:#1D1D1F">REVAM EXIM</span><br>Borderless Bond</div>
+<div style="flex:1 1 280px"><span style="font-weight:600;color:#1D1D1F">Corporate office</span><br>A-610, World Trade Tower, Skoda Showroom, Village Makarba, Ahmedabad 380051, Suit No. 7P</div>
+<div style="flex:1 1 280px"><span style="font-weight:600;color:#1D1D1F">Registered office</span><br>B-306, Radharaman Complex, Opp Ranjan School, NH-8, T B Nagar, Ahmedabad, Gujarat</div>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 24px 28px"><div style="border-top:1px solid #d2d2d7;padding-top:16px">© REVAM EXIM. All rights reserved.</div></div>
+</footer>
+
+</div>
+
+</body>
+</html>
